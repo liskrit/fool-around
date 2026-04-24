@@ -1,6 +1,6 @@
 ---
 name: Daily schedule & free-time menus
-description: Liza's structured weekday schedule with three-tier free-time menu system (grab & go / projects / outings)
+description: Lisa's (Лиса) structured weekday schedule with three-tier free-time menu system (grab & go / projects / outings)
 type: user
 originSessionId: 230431e9-4e82-4dc0-9d8a-304e8c79e4fa
 ---
